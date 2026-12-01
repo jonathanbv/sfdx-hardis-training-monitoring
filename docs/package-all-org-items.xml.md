@@ -9,7 +9,7 @@ Contains the entire list of metadatas that are present in the monitored org (not
 
 <div id="jstree-container"></div>
 
-Metadatas: 1976
+Metadatas: 1977
 
 <details><summary>ApexClass (10)</summary>
 
@@ -95,7 +95,7 @@ Metadatas: 1976
 
 </details>
 
-<details><summary>CustomApplication (32)</summary>
+<details><summary>CustomApplication (33)</summary>
 
 
   • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/NavigationMenus/home" target="_blank">devedapp__Developer_Edition</a><br/>
@@ -126,6 +126,7 @@ Metadatas: 1976
   • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/NavigationMenus/home" target="_blank">standard__Sales</a><br/>
   • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/NavigationMenus/home" target="_blank">standard__SalesCloudMobile</a><br/>
   • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/NavigationMenus/home" target="_blank">standard__SalesforceCMS</a><br/>
+  • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/NavigationMenus/home" target="_blank">standard__ScaleTestApp</a><br/>
   • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/NavigationMenus/home" target="_blank">standard__Service</a><br/>
   • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/NavigationMenus/home" target="_blank">standard__ServiceConsole</a><br/>
   • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/NavigationMenus/home" target="_blank">standard__Shield</a><br/>
