@@ -9,7 +9,7 @@ Package.xml generated from content of SFDX package force-app (folder force-app)
 
 <div id="jstree-container"></div>
 
-Metadatas: 1213
+Metadatas: 1214
 
 <details><summary>ApexClass (6)</summary>
 
@@ -1206,7 +1206,7 @@ Metadatas: 1213
 
 </details>
 
-<details><summary>SharingRules (209)</summary>
+<details><summary>SharingRules (210)</summary>
 
 
   • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">Account</a><br/>
@@ -1286,6 +1286,7 @@ Metadatas: 1213
   • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">DeliveryEstimationSetup</a><br/>
   • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">DevopsActivityLog</a><br/>
   • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">DevopsEnvironment</a><br/>
+  • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">DevopsManifest</a><br/>
   • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">DevopsPipeline</a><br/>
   • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">DevopsPipelineStageTrigger</a><br/>
   • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">DevopsProject</a><br/>
