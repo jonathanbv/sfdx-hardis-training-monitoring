@@ -9,7 +9,19 @@ Contains the list of metadatas that are in the git backup
 
 <div id="jstree-container"></div>
 
-Metadatas: 1039
+Metadatas: 1074
+
+<details><summary>ApexClass (6)</summary>
+
+
+  • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/ApexClasses/home" target="_blank">CrewCapacityBatch</a><br/>
+  • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/ApexClasses/home" target="_blank">CrewCapacityBatchTest</a><br/>
+  • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/ApexClasses/home" target="_blank">CrewSizeBackfillBatch</a><br/>
+  • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/ApexClasses/home" target="_blank">CrewSizeBackfillBatchTest</a><br/>
+  • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/ApexClasses/home" target="_blank">InstallationScheduler</a><br/>
+  • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/ApexClasses/home" target="_blank">InstallationSchedulerTest</a><br/>
+
+</details>
 
 <details><summary>ApexEmailNotifications (1)</summary>
 
@@ -46,6 +58,14 @@ Metadatas: 1039
 
   • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/AssignmentRules/home" target="_blank">Case</a><br/>
   • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/AssignmentRules/home" target="_blank">Lead</a><br/>
+
+</details>
+
+<details><summary>AutoResponseRules (2)</summary>
+
+
+  • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/AutoResponseRules/home" target="_blank">Case</a><br/>
+  • <a href="https://orgfarm-01772716d5-dev-ed.develop.my.salesforce.com/lightning/setup/AutoResponseRules/home" target="_blank">Lead</a><br/>
 
 </details>
 
@@ -188,6 +208,29 @@ Metadatas: 1039
 
 
   • SFDC_DevConsole<br/>
+
+</details>
+
+<details><summary>DigitalExperience (1)</summary>
+
+
+  • enablement/sfdcEnablement_EnablementWorkspace.sfdc_cms__languageSettings/languages<br/>
+
+</details>
+
+<details><summary>DigitalExperienceBundle (1)</summary>
+
+
+  • enablement/sfdcEnablement_EnablementWorkspace<br/>
+
+</details>
+
+<details><summary>DuplicateRule (3)</summary>
+
+
+  • Account.Standard_Account_Duplicate_Rule<br/>
+  • Contact.Standard_Contact_Duplicate_Rule<br/>
+  • Lead.Standard_Lead_Duplicate_Rule<br/>
 
 </details>
 
@@ -684,6 +727,40 @@ Metadatas: 1039
 
 
   • PT1_profilePasswordPolicy1740026011544<br/>
+
+</details>
+
+<details><summary>ProfileSessionSetting (1)</summary>
+
+
+  • PT1_profileSessionSetting1740026011694<br/>
+
+</details>
+
+<details><summary>QuickAction (21)</summary>
+
+
+  • Case.CloseCaseLightning<br/>
+  • Case.LogACall<br/>
+  • Case.NewChildCase<br/>
+  • CollaborationGroup.NewGroupMember<br/>
+  • CollaborationGroup.NewGroupRecord<br/>
+  • FeedItem.NewTaskFromFeedItem<br/>
+  • LogACall<br/>
+  • NewAccount<br/>
+  • NewCase<br/>
+  • NewContact<br/>
+  • NewEvent<br/>
+  • NewGroup<br/>
+  • NewLead<br/>
+  • NewNote<br/>
+  • NewOpportunity<br/>
+  • NewTask<br/>
+  • SendEmail<br/>
+  • Task.Defer<br/>
+  • Task.EditDescription<br/>
+  • Task.UpdatePriority<br/>
+  • Task.UpdateStatus<br/>
 
 </details>
 
